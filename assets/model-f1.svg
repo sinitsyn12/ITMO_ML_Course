@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" role="img" aria-labelledby="title desc">
+  <title id="title">Held-out F1 on 2026 data</title>
+  <desc id="desc">The constant baseline led the four models on 686 observations. F1 is measured on a scale from zero to one.</desc>
+  <rect x="0.5" y="0.5" width="719" height="269" rx="12" fill="#f8fafc" stroke="#dde5ee"/>
+  <g font-family="Arial, sans-serif" fill="#172b41">
+    <text x="25" y="39" font-size="22" font-weight="700">Held-out F1 on 2026 data</text>
+    <text x="25" y="62" font-size="13" fill="#4f6173">Positive-class F1 · 686 eligible hours</text>
+    <line x1="205" x2="205" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="205" y="245" text-anchor="middle" font-size="12" fill="#4f6173">0.0</text>
+    <line x1="297" x2="297" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="297" y="245" text-anchor="middle" font-size="12" fill="#4f6173">0.2</text>
+    <line x1="389" x2="389" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="389" y="245" text-anchor="middle" font-size="12" fill="#4f6173">0.4</text>
+    <line x1="481" x2="481" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="481" y="245" text-anchor="middle" font-size="12" fill="#4f6173">0.6</text>
+    <line x1="573" x2="573" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="573" y="245" text-anchor="middle" font-size="12" fill="#4f6173">0.8</text>
+    <line x1="665" x2="665" y1="78" y2="225" stroke="#d9e1e9"/>
+    <text x="665" y="245" text-anchor="middle" font-size="12" fill="#4f6173">1.0</text>
+    <text x="25" y="103" font-size="14">Constant baseline</text>
+    <rect x="205" y="86" width="259.90" height="23" rx="3" fill="#0f6b60"/>
+    <text x="474.90" y="103" font-size="14" font-weight="700">0.565</text>
+    <text x="25" y="139" font-size="14">Decision tree</text>
+    <rect x="205" y="122" width="244.72" height="23" rx="3" fill="#476b91"/>
+    <text x="459.72" y="139" font-size="14" font-weight="700">0.532</text>
+    <text x="25" y="175" font-size="14">Logistic regression</text>
+    <rect x="205" y="158" width="211.60" height="23" rx="3" fill="#476b91"/>
+    <text x="426.60" y="175" font-size="14" font-weight="700">0.460</text>
+    <text x="25" y="211" font-size="14">Tuned random forest</text>
+    <rect x="205" y="194" width="168.82" height="23" rx="3" fill="#476b91"/>
+    <text x="383.82" y="211" font-size="14" font-weight="700">0.367</text>
+  </g>
+</svg>

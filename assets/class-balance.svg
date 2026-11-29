@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="204" viewBox="0 0 720 204" role="img" aria-labelledby="title desc">
+  <title id="title">Positive-class share by period</title>
+  <desc id="desc">56.3 percent among 2,558 training observations and 39.4 percent among 686 held-out observations. The horizontal axis ranges from zero to 100 percent.</desc>
+  <rect x="0.5" y="0.5" width="719" height="203" rx="12" fill="#f8fafc" stroke="#dde5ee"/>
+  <g font-family="Arial, sans-serif" fill="#172b41">
+    <text x="25" y="39" font-size="22" font-weight="700">Positive-class share by period</text>
+    <text x="25" y="62" font-size="13" fill="#4f6173">Eligible hours with continued low recorded activity</text>
+    <g stroke="#d9e1e9">
+      <path d="M205 78V153 M297 78V153 M389 78V153 M481 78V153 M573 78V153 M665 78V153"/>
+    </g>
+    <g font-size="12" fill="#4f6173" text-anchor="middle">
+      <text x="205" y="175">0%</text>
+      <text x="297" y="175">20%</text>
+      <text x="389" y="175">40%</text>
+      <text x="481" y="175">60%</text>
+      <text x="573" y="175">80%</text>
+      <text x="665" y="175">100%</text>
+    </g>
+    <text x="25" y="103" font-size="14">Training · 2,558 hours</text>
+    <rect x="205" y="86" width="258.98" height="23" rx="3" fill="#476b91"/>
+    <text x="474" y="103" font-size="14" font-weight="700">56.3%</text>
+    <text x="25" y="139" font-size="14">Holdout · 686 hours</text>
+    <rect x="205" y="122" width="181.24" height="23" rx="3" fill="#0f6b60"/>
+    <text x="396" y="139" font-size="14" font-weight="700">39.4%</text>
+  </g>
+</svg>

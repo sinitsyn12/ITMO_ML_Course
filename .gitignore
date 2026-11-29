@@ -1,0 +1,13 @@
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Keep additional exports and local notebook outputs out of Git.
+/data/*
+!/data/README.md
+*.[cC][sS][vV]
+!/data/apple_health_hourly_research.csv
+*.[xX][mM][lL]
+*.[zZ][iI][pP]
+*.executed.ipynb
